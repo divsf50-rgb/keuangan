@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FINOVA | Dashboard Keuangan</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+            <h2>FINOVA<span>.</span></h2>
+        </div>
+
+        <p class="menu-title">MENU UTAMA</p>
+
+        <nav>
+            <a href="#" class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="#transaksi">
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                Transaksi
+            </a>
+
+            <a href="#pemasukan">
+                <i class="fa-solid fa-circle-arrow-down"></i>
+                Pemasukan
+            </a>
+
+            <a href="#pengeluaran">
+                <i class="fa-solid fa-circle-arrow-up"></i>
+                Pengeluaran
+            </a>
+
+            <a href="#tabungan">
+                <i class="fa-solid fa-piggy-bank"></i>
+                Tabungan
+            </a>
+
+            <a href="#laporan">
+                <i class="fa-solid fa-chart-pie"></i>
+                Laporan
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#pengaturan">
+                <i class="fa-solid fa-gear"></i>
+                Pengaturan
+            </a>
+            <a href="login.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Keluar
+            </a>
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Selamat datang kembali! Yuk, atur keuanganmu.</p>
+            </div>
+
+            <div class="profile">
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+                <div class="avatar">DA</div>
+                <div class="profile-info">
+                    <h4>Diva Asofa</h4>
+                    <span>Pengguna</span>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- SUMMARY -->
+        <section class="summary">
+
+            <div class="card balance-card">
+                <div class="card-top">
+                    <span>Saldo Saat Ini</span>
+                    <i class="fa-solid fa-wallet"></i>
+                </div>
+                <h2>Rp300.000</h2>
+                <p><i class="fa-solid fa-circle-check"></i> Saldo keuangan kamu</p>
+            </div>
+
+            <div class="card income-card">
+                <div class="card-top">
+                    <span>Total Pemasukan</span>
+                    <i class="fa-solid fa-arrow-down"></i>
+                </div>
+                <h2>Rp550.000</h2>
+                <p><i class="fa-solid fa-circle-arrow-down"></i> Uang yang masuk</p>
+            </div>
+
+            <div class="card expense-card">
+                <div class="card-top">
+                    <span>Total Pengeluaran</span>
+                    <i class="fa-solid fa-arrow-up"></i>
+                </div>
+                <h2>Rp445.000</h2>
+                <p><i class="fa-solid fa-circle-arrow-up"></i> Uang yang keluar</p>
+            </div>
+
+        </section>
+
+
+        <!-- CONTENT GRID -->
+        <section class="content-grid">
+
+            <div class="panel chart-panel" id="laporan">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Ringkasan Keuangan</h3>
+                        <p>Gambaran keuangan kamu</p>
+                    </div>
+                    <select>
+                        <option>Minggu ini</option>
+                        <option>Bulan ini</option>
+                        <option>Tahun ini</option>
+                    </select>
+                </div>
+
+                <div class="chart">
+                    <div class="chart-bars">
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:75%"></div>
+                            <span>Sen</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:55%"></div>
+                            <span>Sel</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:90%"></div>
+                            <span>Rab</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:45%"></div>
+                            <span>Kam</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:65%"></div>
+                            <span>Jum</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:80%"></div>
+                            <span>Sab</span>
+                        </div>
+                        <div class="bar-item">
+                            <div class="bar income-bar" style="height:50%"></div>
+                            <span>Min</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-legend">
+                    <span><i class="legend income-legend"></i> Pemasukan</span>
+                    <span><i class="legend expense-legend"></i> Pengeluaran</span>
+                </div>
+            </div>
+
+
+            <!-- QUICK ACTION -->
+            <div class="panel action-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Aksi Cepat</h3>
+                        <p>Kelola uang dengan mudah</p>
+                    </div>
+                </div>
+
+                <a href="#pemasukan" class="action-button">
+                    <div class="action-icon green">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div>
+                        <h4>Tambah Pemasukan</h4>
+                        <p>Catat uang masuk</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+
+                <a href="#pengeluaran" class="action-button">
+                    <div class="action-icon orange">
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                    <div>
+                        <h4>Tambah Pengeluaran</h4>
+                        <p>Catat uang keluar</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+
+                <a href="#tabungan" class="action-button">
+                    <div class="action-icon blue">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                    </div>
+                    <div>
+                        <h4>Target Tabungan</h4>
+                        <p>Atur target menabung</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- TRANSAKSI -->
+        <section class="panel transaction-panel" id="transaksi">
+            <div class="panel-heading">
+                <div>
+                    <h3>Transaksi Terbaru</h3>
+                    <p>Daftar aktivitas keuangan kamu</p>
+                </div>
+                <a href="#" class="see-all">Lihat Semua</a>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama Transaksi</th>
+                            <th>Tanggal</th>
+                            <th>Kategori</th>
+                            <th>Jenis</th>
+                            <th>Jumlah</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="transaction-name">
+                                    <div class="small-icon green">
+                                        <i class="fa-solid fa-money-bill"></i>
+                                    </div>
+                                    Uang Saku
+                                </div>
+                            </td>
+                            <td>09 Desember 2026</td>
+                            <td>Pribadi</td>
+                            <td><span class="status income-status">Pemasukan</span></td>
+                            <td class="income-text">+ Rp300.000</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="transaction-name">
+                                    <div class="small-icon orange">
+                                        <i class="fa-solid fa-bag-shopping"></i>
+                                    </div>
+                                    Belanja
+                                </div>
+                            </td>
+                            <td>08 Desember 2026</td>
+                            <td>Kebutuhan</td>
+                            <td><span class="status expense-status">Pengeluaran</span></td>
+                            <td class="expense-text">- Rp150.000</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="transaction-name">
+                                    <div class="small-icon blue">
+                                        <i class="fa-solid fa-book"></i>
+                                    </div>
+                                    Uang Tambahan
+                                </div>
+                            </td>
+                            <td>07 Desember 2026</td>
+                            <td>Pribadi</td>
+                            <td><span class="status income-status">Pemasukan</span></td>
+                            <td class="income-text">+ Rp250.000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 FINOVA. Kelola keuangan jadi lebih mudah.</p>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
